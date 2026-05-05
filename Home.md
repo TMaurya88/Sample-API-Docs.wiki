@@ -10,7 +10,7 @@ The project includes example API references, authentication workflows, request a
 * Illustrate version control workflows for documentation projects
 * Serve as a learning resource for docs-as-code and developer portal implementations
 
-Contents
+# Contents
 * API overview and concepts
 * Authentication and authorization guides
 * Endpoint reference documentation
