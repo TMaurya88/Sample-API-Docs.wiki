@@ -14,22 +14,26 @@ The API key. To generate an API key, navigate in the Incident Management UI to *
 Use the following format to submit cURL API requests:
 
 ---
-curl "https://api.dev.moogsoft.cloud/v1/integrations/events" \`
- `-H "Content-Type: application/json" \`
- `-H 'apiKey: <your-API-key>' \`
- `-d '{`
-    `"description": "CPU spike to 75%",`
-    `"severity": 4,`
-    `"source": "www.your-source.com",`
-    `"check": "cpu",`
-    `"service": [`
-        `"retail",`
-        `"support"`
-    `],`
-    `"tags": {`
-        `"key": "value"`
-    `}`
-`}'
+
+curl "https://api.dev.moogsoft.cloud/v1/integrations/events" \
+ -H "Content-Type: application/json" \
+ -H 'apiKey: <your-API-key>' \
+
+ -d '{
+
+    "description": "CPU spike to 75%",
+    "severity": 4,
+    "source": "www.your-source.com",
+    "check": "cpu",
+    "service": [
+        "retail",
+        "support"
+    ],
+    "tags": {
+        "key": "value"
+    }
+}'
+
 ---
 
 While cURL is the most popular, other languages are supported. Use the language selector to view the other supported languages and to use in the request:
