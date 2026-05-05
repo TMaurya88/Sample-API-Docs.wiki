@@ -1,7 +1,6 @@
-# Incident Management API Documentation
-## Overview
+# Overview
 APEX AIOps Incident Management supports "API-first" workflows. You can perform your setup, configuration, and analysis tasks programmatically using Incident Management API endpoints.
-## Before you begin: important notes
+# Before you begin: important notes
 * Incident Management Engineering has adopted a policy of limiting GET requests to a maximum of 1000 records. You can retrieve all records, but you should use multiple iterative requests to retrieve large data sets.
 * Moogs API operations are classified as follows:
   * Safe operations — All GET operations are safe operations.
