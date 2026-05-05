@@ -1,0 +1,1 @@
+This API generates standard HTTP response codes. For descriptions of these codes, see [www.w3.org](https://www.w3.org/) or a similar reference.
